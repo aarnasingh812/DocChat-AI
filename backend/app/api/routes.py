@@ -94,7 +94,7 @@ async def upload_pdf(file: UploadFile = File(...), user: dict = Depends(current_
 
 # ── Chat ──────────────────────────────────────────────────────────────────────
 
-@router.post("/chat", response_model, tags=["Chat"])
+@router.post("/chat", response_model=ChatResponse, tags=["Chat"])
 async def chat(req: ChatRequest, user: dict = Depends(current_user)):
     """
     Answer a question using the RAG pipeline for the given session.
