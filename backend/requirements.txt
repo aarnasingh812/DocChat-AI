@@ -11,3 +11,5 @@ google-genai
 rank_bm25
 cohere
 PyMuPDF
+groq
+detoxify
